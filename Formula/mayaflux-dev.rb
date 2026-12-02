@@ -46,7 +46,7 @@ class MayafluxDev < Formula
     ohai "Verifying download integrity..."
     sha_url = "#{stable.url}.sha256"
     
-    expected_sha = Utils.safe_popen_read("curl", "-fsSL", sha_url).strip
+    expected_sha = Utils.safe_popen_read("curl", "-fsSL", sha_url).split.first.to_s
     actual_sha = Digest::SHA256.file(cached_download).hexdigest
     
     if expected_sha != actual_sha
