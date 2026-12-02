@@ -39,7 +39,7 @@ class MayafluxDev < Formula
   depends_on "utf8proc"
   depends_on "nlohmann-json"
   depends_on "pugixml"
-  depends_on "mayaflux/mayaflux/stb"
+  depends_on "zstd"
   
   def install
     # Fetch and verify SHA256 dynamically from GitHub release
